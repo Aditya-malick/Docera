@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Outfit:wght@100..900&display=swap');
+#containerA{
+    padding: 30px;
+    color: rgb(63, 63, 63);
+    font-size: larger;
+    overflow: scroll;
+}
+
+#lekha{
+    margin: 5px;
+    background: -webkit-linear-gradient(16deg, #4b90ff, #ff5546);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#Diet{
+    height: full;
+    margin: 10px;
+    padding: 10px;
+}
+
+#Diet input{
+    padding: 7px 20px ;
+    border: 2px solid blue;
+    border-radius: 10px;
+    width: 44%;
+    margin: 10px 15px;
+    font-size: larger;
+}
+
+#Diet2{
+    height: full;
+    margin: 10px;
+}
+
+#Diet2 input{
+    padding: 7px 20px ;
+    border: 2px solid blue;
+    border-radius: 10px;
+    width: 92%;
+    margin: 10px 27px;
+    font-size: larger;
+}
+
+#Diet select{
+    padding: 7px 20px ;
+    border: 2px solid blue;
+    border-radius: 10px;
+    width: 44%;
+    margin: 10px 16px;
+    font-size: larger;
+}
+
+#submit{
+    margin: 10px 32px;
+}
+
+#text{
+    margin-top: 10px;
+    font-size: larger;
+    background: -webkit-linear-gradient(16deg, #3d82f0, #46afff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+
+}
+.heading{
+    font-size: xx-large;
+    background: -webkit-linear-gradient(16deg, #1756ba, #023e6b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: right;
+
+}
+#answer{
+    margin-top: 10px;
+    font-family: lato;
+    color: gray;
+}
