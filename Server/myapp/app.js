@@ -16,10 +16,11 @@ app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
 
-app.use('/api',require('./routes/index'));
+app.use('/api',require('./routes/diet'));
+app.use('/api',require('./routes/chatResponce'))
 
 app.listen(4000,() => {
-  console.log(`Server is running on port ${3000}`);
+  console.log(`Server is running on port ${4000}`);
 });
 
 module.exports = app;

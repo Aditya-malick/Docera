@@ -18,7 +18,7 @@ router.post("/diet", async (req, res) => {
     const model = new ChatGoogleGenerativeAI({
       model: "models/gemini-2.0-flash", // or gemini-2.5-flash
       maxOutputTokens: 2048,
-      temperature: 0.3,
+      temperature: 0.1,
       apiKey: process.env.GOOGLE_API_KEY,
     });
 

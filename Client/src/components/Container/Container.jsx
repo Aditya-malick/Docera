@@ -32,7 +32,7 @@ const Container = () => {
 
     try {
       console.log(formData)
-      const res = await axios.post("http://localhost:3000/api/diet", formData);
+      const res = await axios.post("http://localhost:4000/api/diet", formData);
       setResponseData(res.data.answer); // backend should return { answer: "AI output" }
     } catch (err) {
       console.error("Error submitting form:", err);
@@ -44,13 +44,13 @@ const Container = () => {
 
 
   return (
-    <div className='w-full bg-gray-200 flex justify-around items-end'>
+    <div className='w-full h-full bg-gray-200 flex justify-around items-center '>
       <div className='h-[95%] max-w-[43%] min-w-[30%] bg-white rounded-lg border-gray-300 border-4 '>
         <form
           onSubmit={handleSubmit}
           className=" border border-white/20"
         >
-          <h2 id='lekha' className="text-2xl font-extrabold text-center mb-4 text-gray-800">
+          <h2 id='lekha' className="text-2xl font-extrabold text-center mb-4 text-gray-800 ">
             🥗 Diet & Details Form
           </h2>
 
@@ -137,8 +137,6 @@ const Container = () => {
             {loading ? "Submitting..." : "🚀 Submit"}
           </button>
         </form>
-
-
       </div>
       <div id="containerA" className='h-[95%] bg-white w-[55%] rounded-lg p-10 border-gray-300 border-4'>
         <div className="w-full  mt-6 p-4 ">
@@ -146,7 +144,6 @@ const Container = () => {
           {/* {!loading || responseData? <h1 id='text'>I am here to Help you</h1>
           : */}
           <ReactMarkdown id="answer">{loading ? "Waiting for AI..." : responseData}</ReactMarkdown>
-          
         </div>
       </div>
     </div>
