@@ -4,6 +4,7 @@ import Main from "./components/Main/main"
 import { Routes, Route } from 'react-router-dom'
 import Chat from './components/Chat/Chat'
 import NewPage from './components/NewPage/NewPage'
+import Button from './components/Button/button'
 
 function App() {
 
@@ -19,6 +20,7 @@ function App() {
             <Route path="/analysis" element={<Container />} />
             <Route path="/chat" element={<Chat />} />
             <Route path='/newPage' element={<NewPage />} />
+            <Route path='/button' element={<Button />} />
           </Routes>
         </div>
       </div>

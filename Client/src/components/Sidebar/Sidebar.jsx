@@ -3,6 +3,7 @@ import "./Sidebar.css"
 import { assets } from "../../assets/assets"
 import { Link } from 'react-router-dom'
 import { Context } from '../../Context/Context'
+import Button from '../Button/button'
 const Sidebar = () => {
 
     const {
@@ -28,8 +29,8 @@ const Sidebar = () => {
                 </div>
                 <div className="new-chat">
                     <img src={assets.plus_icon} alt="" />
-                    {extended ? <Link to="/analysis">Analyze Diet</Link> : null}
-                    {extended ? <div onClick={() => { newChat() }}>Analyze Diet</div> : null}
+
+                    {extended ? <Link onClick={() => { newChat() }}>New Chat</Link> : null}
                 </div>
                 {extended ?
                     <div className="recent">

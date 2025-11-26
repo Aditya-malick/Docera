@@ -93,7 +93,7 @@ const Main = () => {
                     </div>
 
                     <p className="bottom-info">
-                        Gemini may display inaccurate info, so double-check its results.
+                        MedHelp may display inaccurate info, so double-check its results.
                     </p>
                 </div>
             </div>
